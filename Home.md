@@ -1,1 +1,1 @@
-Welcome to the Ruby-on-Rails wiki!
+[2017 Final Exam](https://github.com/JinyiChenUofT/Ruby-on-Rails/wiki/2017-Final-Exam)
