@@ -1,0 +1,1 @@
+[jquery的$(function(){})和$(document).ready(function(){}) 的区别](https://www.cnblogs.com/slyzly/articles/7809935.html)
