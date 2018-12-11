@@ -10,5 +10,5 @@ The classes above can be combined to create more dynamic and flexible layouts.
 
 Tip: Each class scales up, so if you wish to set the same widths for sm and md, you only need to specify sm.
 
-* `<col-3 col-sm-4 col-md-6>`: col-3 in all situations
+
 * `<col-sm-4 col-md-6>`: col-4 for small devices, col-6 for medium devices
